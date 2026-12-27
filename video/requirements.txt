@@ -1,0 +1,12 @@
+# torch is the one in the base image (see Dockerfile); the pin keeps pip from replacing it.
+runpod==2.5.0
+torch==2.8.0
+diffusers==0.43.0
+transformers==5.27.1
+accelerate==1.16.0
+safetensors==0.8.0
+imageio[ffmpeg]==2.39.0
+ftfy==6.3.1
+sentencepiece==0.2.3
+huggingface_hub==2.8.0
+numpy==2.4.6
