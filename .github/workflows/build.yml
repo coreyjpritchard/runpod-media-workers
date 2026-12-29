@@ -20,6 +20,8 @@ jobs:
             context: ./video
           - image: qwen-image-2512
             context: ./image
+          - image: qwen-image-edit-2511
+            context: ./image-edit
 
     steps:
       - name: Checkout
